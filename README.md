@@ -43,13 +43,13 @@ Sou estudante do Técnico em Desenvolvimento de Sistemas no Senac São Leopoldo.
 
 ## Estatísticas e linguagens
 
-<!-- Serviços externos podem falhar; remova os cards indisponíveis ou hospede sua própria instância. -->
 <div align="center">
 
-![Estatísticas](https://github-readme-stats.vercel.app/api?username=reuelpombo&show_icons=true&theme=tokyonight)
-![Linguagens](https://github-readme-stats.vercel.app/api/top-langs/?username=reuelpombo&layout=compact&theme=tokyonight)
+![TypeScript](https://img.shields.io/badge/Linguagem%20Principal-TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Stack](https://img.shields.io/badge/Stack-Full--Stack%20%7C%20SQL-14213d?style=for-the-badge)
+![Repositórios](https://img.shields.io/badge/GitHub-@reuelpombo-181717?style=for-the-badge&logo=github&logoColor=white)
 
-![Streak](https://streak-stats.demolab.com?user=reuelpombo&theme=tokyonight)
+![Streak](https://streak-stats.demolab.com?user=reuelpombo&theme=tokyonight&hide_border=true)
 
 </div>
 
@@ -57,21 +57,4 @@ Sou estudante do Técnico em Desenvolvimento de Sistemas no Senac São Leopoldo.
 
 <div align="center">
 
-![Hackathon](https://img.shields.io/badge/Hackathon%20Sa%C3%BAde%20%2BTech%202026-3%C2%BA%20Lugar-1E3A8A?style=for-the-badge)
-![Foco](https://img.shields.io/badge/Foco-TypeScript%20%7C%20Full--Stack-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Status](https://img.shields.io/badge/Status-Em%20evolu%C3%A7%C3%A3o%20cont%C3%ADnua-0F766E?style=for-the-badge)
-
-</div>
-
-## Conquistas e destaque
-
-- 🏆 **3º Lugar — Hackathon Saúde +Tech 2026** com o projeto **TôContigo** (assistente virtual de saúde voltado à continuidade do cuidado no SUS).
-- 💻 **Projetos ativos em TypeScript e Full-Stack:** desenvolvimento de aplicações como *TôContigo*, *petShopVet4Patas*, *SECHURCH* e *Lince Guard*.
-- 📚 **Foco atual:** evolução em TypeScript, POO, modelagem de dados/SQL e desenvolvimento web moderno.
-
-## Contato
-
-- LinkedIn: https://www.linkedin.com/in/reuel-pombo-b75859410/
-- E-mail: reuelpombolima@gmail.com
-
-<div align="center">
+![Hackathon](
