@@ -2,7 +2,7 @@
 
 ![Banner](https://capsule-render.vercel.app/api?type=waving&color=0:14213d,100:3178c6&height=190&section=header&text=Reuel%20Rickard%20Lima%20Pombo&fontSize=36&fontColor=ffffff)
 
-# Olá, eu sou Reuel Rickard Lima Pombo!
+# Olá, eu sou Reuel Pombo!
 
 **Estudante de Desenvolvimento de Sistemas**
 
@@ -53,23 +53,21 @@ Sou estudante do Técnico em Desenvolvimento de Sistemas no Senac São Leopoldo.
 
 </div>
 
-## Gráfico de atividade
+## Destaques do perfil
 
+<div align="center">
 
+![Hackathon](https://img.shields.io/badge/Hackathon%20Sa%C3%BAde%20%2BTech%202026-3%C2%BA%20Lugar-1E3A8A?style=for-the-badge)
+![Foco](https://img.shields.io/badge/Foco-TypeScript%20%7C%20Full--Stack-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Status](https://img.shields.io/badge/Status-Em%20evolu%C3%A7%C3%A3o%20cont%C3%ADnua-0F766E?style=for-the-badge)
 
-![Atividade](https://github-readme-activity-graph.vercel.app/graph?username=reuelpombo&theme=tokyo-night&hide_border=true)
+</div>
 
-## Troféus
+## Conquistas e destaque
 
-![Troféus](https://github-profile-trophy.vercel.app/?username=reuelpombo&theme=darkhub&row=1&column=5&margin-w=8)
-
-## Animação de contribuições
-
-<!-- Só aparecerá após executar o workflow snake.yml e criar a branch output. -->
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/reuelpombo/reuelpombo/output/github-snake-dark.svg" />
-  <img alt="Animação de contribuições" src="https://raw.githubusercontent.com/reuelpombo/reuelpombo/output/github-snake.svg" />
-</picture>
+- 🏆 **3º Lugar — Hackathon Saúde +Tech 2026** com o projeto **TôContigo** (assistente virtual de saúde voltado à continuidade do cuidado no SUS).
+- 💻 **Projetos ativos em TypeScript e Full-Stack:** desenvolvimento de aplicações como *TôContigo*, *petShopVet4Patas*, *SECHURCH* e *Lince Guard*.
+- 📚 **Foco atual:** evolução em TypeScript, POO, modelagem de dados/SQL e desenvolvimento web moderno.
 
 ## Contato
 
@@ -77,9 +75,3 @@ Sou estudante do Técnico em Desenvolvimento de Sistemas no Senac São Leopoldo.
 - E-mail: reuelpombolima@gmail.com
 
 <div align="center">
-
-![Visitas](https://komarev.com/ghpvc/?username=reuelpombo&color=blue&style=flat-square)
-
-</div>
-
-![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:14213d,100:3178c6&height=100&section=footer)
