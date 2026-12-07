@@ -1,6 +1,6 @@
 <div align="center">
 
-![Banner](https://capsule-render.vercel.app/api?type=waving&color=0:14213d,100:3178c6&height=190&section=header&text=Reuel%20Rickard%20Lima%20Pombo&fontSize=36&fontColor=ffffff)
+![Banner](https://capsule-render.vercel.app/api?type=waving&color=0:14213d,100:3178c6&height=190&section=header&text=Reuel%20Pombo&fontSize=36&fontColor=ffffff)
 
 # Olá, eu sou Reuel Pombo!
 
